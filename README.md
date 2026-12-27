@@ -2,7 +2,7 @@
 
 A moody little robot that lives above your taskbar, or on your Dock on a Mac. Pet it, slap it or throw it. It will have opinions.
 
-Play with Bonk in the browser at https://bonk-bot.vercel.app
+Play with Bonk in the browser at https://bonk-bot-xi.vercel.app
 
 ## Downloads
 
