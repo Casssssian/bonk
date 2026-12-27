@@ -14,7 +14,12 @@ Play with Bonk in the browser at https://meet-bonk.vercel.app
 
 **Windows:** unzip the folder and open Bonk.exe. The app isn't signed, so Windows may warn you the first time.
 
-**Mac:** unzip it, move Bonk to Applications and open it. It isn't signed, so your Mac will block it once. To allow it, choose Open Anyway in System Settings, under Privacy & Security.
+**Mac:**
+
+1. Unzip it, move Bonk to Applications and open it.
+2. It isn't signed, so your Mac blocks it. Click Done.
+3. In System Settings, open Privacy & Security.
+4. Scroll down and click Open Anyway, just once.
 
 To quit, right-click Bonk.
 
