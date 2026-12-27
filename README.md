@@ -7,8 +7,8 @@ Play with Bonk in the browser at https://meet-bonk.vercel.app
 ## Downloads
 
 - [Windows 10 or 11](https://github.com/Casssssian/bonk/releases/latest/download/Bonk-Windows.zip)
-- [Mac with Apple Silicon](https://github.com/Casssssian/bonk/releases/latest/download/Bonk-Mac.zip), macOS 13 or later, early version
-- [Mac with an Intel chip](https://github.com/Casssssian/bonk/releases/latest/download/Bonk-Mac-Intel.zip), macOS 13 or later, early version
+- [Mac with Apple Silicon](https://github.com/Casssssian/bonk/releases/latest/download/Bonk-Mac.zip), macOS 13 or later
+- [Mac with an Intel chip](https://github.com/Casssssian/bonk/releases/latest/download/Bonk-Mac-Intel.zip), macOS 13 or later
 
 ## Opening it
 
